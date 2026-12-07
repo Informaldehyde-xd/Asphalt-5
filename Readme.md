@@ -19,6 +19,7 @@ and a malware test is recommended before for your own satisfaction.
 
 ![menu](preview/img1.jpg)
 ![1](preview/img2.jpg)
+# This game have the screen adjustment menu, Tap with 4 fingers at once to activate the menu.
 ![2](preview/img3.jpg)
 ![3](preview/img4.jpg)
 ![4](preview/img5.jpg)
