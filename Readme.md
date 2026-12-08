@@ -1,6 +1,8 @@
 ### Asphalt 5
 Patched for Android-16 by Informaldehyde-xd 
 
+EDIT; it have many bugs so please do not download yet.
+
 from the requests......
 
 put the asphalt5 folder in the internal storage/gameloft/games/.
