@@ -1,7 +1,5 @@
 ### Asphalt 5
-Patched for Android-16 by Informaldehyde-xd 
-
-EDIT; it have many bugs so please do not download yet.
+Patched for Android-16 by Informaldehyde-xd
 
 from the requests......
 
